@@ -1,4 +1,4 @@
-# Matinfo Tech
+# MatinfoTech
 
 **Engineering software that makes a difference.**
 
@@ -6,7 +6,7 @@ Independent software engineering in Switzerland: open-source developer tools, pr
 
 **[Visit matinfo.tech](https://matinfo.tech)** | [Products](https://matinfo.tech/products/) | [About](https://matinfo.tech/about/) | [dev@matinfo.tech](mailto:dev@matinfo.tech)
 
-[![Matinfo Tech: engineering software that makes a difference. Visit matinfo.tech](assets/banner.png)](https://matinfo.tech)
+[![MatinfoTech: engineering software that makes a difference. Visit matinfo.tech](assets/banner.png)](https://matinfo.tech)
 
 ---
 
@@ -74,4 +74,4 @@ For a question, an idea or a collaboration:
 
 ---
 
-<sub>Matinfo Tech, independent software engineering, Switzerland. [matinfo.tech](https://matinfo.tech)</sub>
+<sub>MatinfoTech, independent software engineering, Switzerland. [matinfo.tech](https://matinfo.tech)</sub>
