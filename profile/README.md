@@ -21,6 +21,7 @@ A local privacy layer for AI tools. It swaps personal data for placeholders befo
 | Tool | What it is | Repository |
 |:--|:--|:--|
 | pii-airlock | Command line, local gateway, Claude Code hooks | [matinfo-tech/pii-airlock](https://github.com/matinfo-tech/pii-airlock) |
+| pii-airlock-core | Python library | [matinfo-tech/pii-airlock](https://github.com/matinfo-tech/pii-airlock) |
 | PII Airlock extension | Browser extension for Chrome and Firefox | [matinfo-tech/pii-airlock-extension](https://github.com/matinfo-tech/pii-airlock-extension) |
 
 ### [Markdown PDF Export](https://matinfo.tech/products/markdown-pdf-export/)
